@@ -1,0 +1,13 @@
+build/
+tools/remedybg/remedybg.exe
+tools/compiler/*
+
+settings/*
+
+dbuilder.exe
+main.exe
+main
+
+*.obj
+*.o
+*.lnk
